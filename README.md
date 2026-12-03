@@ -26,6 +26,7 @@ A growing collection of **free, zero-dependency browser tools** for foreign bran
 | **Madrid China Fee Calculator** | WIPO 2026 fees: application (CHF 220/110) & renewal (441/220) plus China-phase requirements | [Open](madrid-china-fee-calculator.html) |
 | **Opposition Grounds Advisor** | 4 questions: can you oppose, absolute vs relative grounds | [Open](opposition-grounds-advisor.html) |
 | **Opposition Deadline Checker** | Publication date → 3 months (before 2027) or 2 months (from 1 Jan 2027), exact deadline and days left | [Open](opposition-window-checker.html) |
+| **Opposition Defense Planner** | Opposed in China? 30-day reply deadline from receipt, 3-month evidence window, defence document pack, direct CNIPA and Madrid routes | [Open](opposition-defense-planner.html) |
 | **Invalidation Grounds Checker** | Challenge a registered mark; 5-year limit & exceptions | [Open](trademark-invalidation-checker.html) |
 | **Trademark Squatting Response Advisor** | Someone registered your brand in China (抢注 / bad faith): rank opposition vs invalidation (5-yr/well-known exception) vs 撤三 vs civil action, with deadlines, fees & evidence | [Open](trademark-squatting-response-advisor.html) |
 | **Use-Evidence Checklist Builder** | Score use evidence for 3-year non-use cancellation (撤三) | [Open](trademark-use-evidence-builder.html) |
