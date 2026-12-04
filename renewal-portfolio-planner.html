@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China Trademark Renewal Portfolio Planner &amp; .ics Docket | Huaqing IP</title>
+<meta name="description" content="Track every China trademark renewal in one place. Enter registration or expiry dates to get each 10-year expiry, 12-month renewal window, 6-month grace deadline and official CNIPA fees — then download an .ics calendar docket. Free, browser-only, no sign-up.">
+<meta name="keywords" content="china trademark renewal calendar, china trademark portfolio, cnipa renewal deadline, multiple trademark renewal tracker, china trademark renewal fee, trademark docket china, china trademark grace period">
+<link rel="canonical" href="https://huaqingip.com/china-ip-tools/renewal-portfolio-planner.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="China Trademark Renewal Portfolio Planner | Huaqing IP">
+<meta property="og:description" content="One renewal clock for your whole China portfolio: expiries, 12-month windows, 6-month grace deadlines, official fees and an exportable .ics docket.">
+<meta property="og:url" content="https://huaqingip.com/china-ip-tools/renewal-portfolio-planner.html">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23d4a24e'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%231a1407' font-family='Arial' font-weight='bold'>IP</text></svg>">
+<style>
+  :root{--bg:#0f1420;--card:#182031;--line:#27324a;--txt:#e8edf6;--mut:#9aa7bd;--acc:#d4a24e;--ok:#3fa66e;--warn:#e0a23c;--bad:#dd5d5d;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;padding:22px 14px 54px}
+  .wrap{max-width:860px;margin:0 auto}
+  .top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);margin-bottom:20px;gap:12px;flex-wrap:wrap}
+  .top a{color:var(--acc);text-decoration:none}
+  h1{font-size:28px;line-height:1.25;letter-spacing:-.35px;margin-bottom:8px}
+  h1 em{font-style:normal;color:var(--acc)}
+  .sub{color:var(--mut);font-size:14.5px;margin-bottom:22px;max-width:720px}
+  .sub b{color:var(--txt)}
+  h2{font-size:17px;margin:28px 0 14px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+  .fh{font-size:15px;margin:0 0 14px;color:var(--acc)}
+  label,.flabel{display:block;font-size:13px;color:var(--mut);margin-bottom:7px}
+  .opt{font-size:11.5px;color:#76839a;font-weight:400}
+  input[type=text],input[type=number],input[type=date]{width:100%;min-width:0;background:#0c111c;border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:12px 14px;font-size:16px}
+  input:focus{outline:none;border-color:var(--acc)}
+  .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .fgrid.tight{margin-top:14px}
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+  .seg button{background:#0c111c;border:1px solid var(--line);color:var(--mut);border-radius:10px;padding:11px 12px;font-size:13px;cursor:pointer;text-align:left;line-height:1.35}
+  .seg button b{display:block;color:var(--txt);font-size:13.5px;margin-bottom:2px}
+  .seg button span{display:block;font-size:11.8px;color:var(--mut);margin-top:2px}
+  .seg button.on{border-color:var(--acc);background:rgba(212,162,78,.09)}
+  .seg button.on b{color:var(--acc)}
+  .fee{grid-template-columns:1fr 1fr;margin-top:0}
+  .feerow{display:grid;grid-template-columns:150px 1fr;gap:14px;align-items:start;margin-top:16px}
+  .feerow label{margin:10px 0 0}
+  .btn{width:100%;margin-top:16px;background:var(--acc);border:0;color:#1a1407;font-weight:800;font-size:15px;padding:13px;border-radius:10px;cursor:pointer}
+  .btn:hover{filter:brightness(1.06)}
+  .err{color:var(--bad);font-size:13px;margin-top:10px;display:none}
+  .err.show{display:block}
+  .formfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:13px}
+  .linkbtn{background:none;border:0;color:var(--acc);font-size:12.8px;cursor:pointer;padding:0;text-decoration:underline}
+  .formfoot span{font-size:12.3px;color:var(--mut)}
+  .asof{font-size:12.5px;color:var(--mut);margin:-8px 0 14px}
+  .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:18px 0 6px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 13px}
+  .stat span{display:block;font-size:11.8px;color:var(--mut);line-height:1.3}
+  .stat b{display:block;font-size:22px;line-height:1.15;margin-top:5px;letter-spacing:-.3px}
+  .stat.fee b{font-size:16px;color:var(--acc);padding-top:4px}
+  .listhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin:24px 0 12px}
+  .listhead h2{margin:0}
+  .actions{display:flex;gap:8px;flex-wrap:wrap}
+  .act{background:#0c111c;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:8px 12px;font-size:12.5px;cursor:pointer}
+  .act:hover{border-color:var(--acc);color:var(--acc)}
+  .act.primary{background:var(--acc);border-color:var(--acc);color:#1a1407;font-weight:700}
+  .act:disabled{opacity:.4;cursor:not-allowed}
+  .empty{border:1px dashed var(--line);border-radius:12px;padding:24px;text-align:center;color:var(--mut);font-size:13.5px}
+  .empty b{display:block;color:var(--txt);font-size:15px;margin-bottom:5px}
+  .mark{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:16px;margin-bottom:12px}
+  .mark.urgent{border-color:rgba(221,93,93,.5)}
+  .mark.grace{border-color:rgba(221,93,93,.5);background:linear-gradient(0deg,rgba(221,93,93,.04),rgba(221,93,93,.04)),var(--card)}
+  .mhead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .mname{min-width:0}
+  .mname b{font-size:16.5px;display:block;line-height:1.3;word-break:break-word}
+  .mname span{font-size:12.2px;color:var(--mut);display:block;margin-top:3px}
+  .pill{flex:0 0 auto;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+  .pill.open{background:rgba(224,162,60,.14);color:var(--warn);border:1px solid rgba(224,162,60,.55)}
+  .pill.urgent{background:rgba(221,93,93,.14);color:var(--bad);border:1px solid rgba(221,93,93,.55)}
+  .pill.grace{background:rgba(221,93,93,.14);color:var(--bad);border:1px solid rgba(221,93,93,.55)}
+  .pill.upcoming{background:rgba(154,167,189,.1);color:var(--mut);border:1px solid var(--line)}
+  .pill.lapsed{background:rgba(221,93,93,.08);color:#b87373;border:1px solid rgba(221,93,93,.35)}
+  .mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px;padding-top:13px;border-top:1px solid var(--line)}
+  .mcell{min-width:0}
+  .mcell span{display:block;font-size:11.3px;color:var(--mut);line-height:1.25}
+  .mcell b{display:block;font-size:13.6px;margin-top:4px;line-height:1.35;word-break:break-word}
+  .mcell b small{display:block;font-size:11.3px;color:var(--mut);font-weight:400;margin-top:1px}
+  .mnote{font-size:12.6px;color:var(--mut);margin-top:12px}
+  .mnote b{color:var(--txt)}
+  .mfoot{display:flex;justify-content:flex-end;margin-top:8px}
+  .remove{background:none;border:0;color:#76839a;font-size:11.8px;cursor:pointer;padding:2px 0}
+  .remove:hover{color:var(--bad)}
+  .clocks{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .clock{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .clock .n{font-size:11px;color:var(--acc);font-weight:800;letter-spacing:.4px;text-transform:uppercase}
+  .clock b{display:block;font-size:18px;line-height:1.2;margin:6px 0 4px}
+  .clock p{font-size:12.6px;color:var(--mut)}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .mini b{font-size:13.5px;display:block;margin-bottom:4px}
+  .mini p{font-size:13.2px;color:var(--mut)}
+  table{width:100%;border-collapse:collapse;font-size:13.4px}
+  th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--mut);font-size:12px;font-weight:600}
+  td:last-child,th:last-child{text-align:right}
+  .src{font-size:12px;color:var(--mut);margin-top:10px}
+  details{border-top:1px solid var(--line);padding:12px 0}
+  details summary{cursor:pointer;font-size:14px;font-weight:600}
+  details p{font-size:13.8px;color:var(--mut);margin-top:8px}
+  .cta{display:inline-block;margin-top:14px;background:var(--acc);color:#1a1407;text-decoration:none;font-weight:800;padding:11px 16px;border-radius:9px;font-size:14px}
+  .ghost{display:inline-block;margin-top:14px;margin-left:8px;border:1px solid var(--line);color:var(--mut);text-decoration:none;padding:10px 14px;border-radius:9px;font-size:13px}
+  footer{border-top:1px solid var(--line);margin-top:30px;padding-top:16px;font-size:12.5px;color:var(--mut)}
+  footer a{color:var(--acc);text-decoration:none}
+  @media(max-width:700px){
+    h1{font-size:23px}
+    .fgrid,.grid2,.clocks{grid-template-columns:1fr}
+    .feerow{grid-template-columns:1fr;gap:6px}
+    .feerow label{margin:0}
+    .stats{grid-template-columns:1fr 1fr}
+    .stat.fee{grid-column:1 / -1}
+    .mgrid{grid-template-columns:1fr 1fr}
+    .mhead{flex-direction:column}
+    .seg{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="index.html">← All free tools</a><span>Huaqing IP · CNIPA-recorded agency</span></div>
+
+  <h1>One renewal clock for your <em>whole China portfolio</em>.</h1>
+  <div class="sub">A Chinese trademark lasts <b>10 years</b>, can be renewed in the <b>12 months</b> before expiry, and survives a <b>6-month grace period</b> after it. CNIPA does not run a portfolio docket for you. Add every registration you own, see which marks are close to lapsing, and export a calendar your team can actually use.</div>
+
+  <div class="card">
+    <div class="fh">Add a registration</div>
+    <div class="fgrid">
+      <div>
+        <label for="mark">Mark name</label>
+        <input type="text" id="mark" maxlength="50" placeholder="e.g. AURORA" autocomplete="off">
+      </div>
+      <div>
+        <label for="regno">Registration No. <span class="opt">optional</span></label>
+        <input type="text" id="regno" maxlength="30" placeholder="e.g. 12345678" autocomplete="off">
+      </div>
+    </div>
+
+    <div style="margin-top:16px">
+      <label>Which date do you have?</label>
+      <div class="seg" role="group" aria-label="Date basis">
+        <button type="button" class="on" id="m-reg" data-mode="reg"><b>Registration date</b><span>The approval date (注册日期) on the certificate</span></button>
+        <button type="button" id="m-exp" data-mode="exp"><b>Expiry date</b><span>The end date (有效期至) on the certificate</span></button>
+      </div>
+    </div>
+
+    <div class="fgrid tight">
+      <div>
+        <label for="date" id="dateLabel">Registration date</label>
+        <input type="date" id="date">
+      </div>
+      <div>
+        <label for="classes">Classes covered</label>
+        <input type="number" id="classes" value="1" min="1" max="45" step="1">
+      </div>
+    </div>
+
+    <div class="feerow">
+      <div class="flabel">Official fee basis</div>
+      <div class="seg fee" role="group" aria-label="Fee basis" id="feeSeg">
+        <button type="button" class="on" id="fee-online" data-fee="online"><b>Online e-filing</b><span>CNY 450 / class · late fee CNY 225 / class</span></button>
+        <button type="button" id="fee-paper" data-fee="paper"><b>Paper filing</b><span>CNY 500 / class · late fee CNY 250 / class</span></button>
+      </div>
+    </div>
+
+    <button class="btn" id="add">Add to portfolio →</button>
+    <div class="err" id="error"></div>
+    <div class="formfoot">
+      <button class="linkbtn" type="button" id="loadExample">Load a 3-mark example</button>
+      <span>Runs only in this browser · nothing is uploaded</span>
+    </div>
+  </div>
+
+  <div class="asof" id="asof"></div>
+
+  <div class="stats" id="stats">
+    <div class="stat"><span>Marks tracked</span><b id="s-marks">0</b></div>
+    <div class="stat"><span>Renew now</span><b id="s-open">0</b></div>
+    <div class="stat"><span>In grace</span><b id="s-grace">0</b></div>
+    <div class="stat"><span>Lapsed</span><b id="s-lapsed">0</b></div>
+    <div class="stat fee"><span>Official fees due now</span><b id="s-fee">CNY 0</b></div>
+  </div>
+
+  <div class="listhead">
+    <h2>Your renewal docket</h2>
+    <div class="actions">
+      <button class="act primary" id="ics" disabled>Download .ics</button>
+      <button class="act" id="csv" disabled>CSV</button>
+      <button class="act" id="clear" disabled>Clear</button>
+    </div>
+  </div>
+  <div id="list"><div class="empty"><b>No marks yet.</b>Add a registration above, or load the example to see how the docket works.</div></div>
+
+  <h2>Four dates, not one</h2>
+  <div class="clocks">
+    <div class="clock"><div class="n">Term</div><b>10 years</b><p>Counted from the registration approval date. The expiry date is the day before the 10th anniversary.</p></div>
+    <div class="clock"><div class="n">Window</div><b>12 months</b><p>You can file a renewal from 12 months before expiry — not earlier. This is the cheapest, safest window.</p></div>
+    <div class="clock"><div class="n">Grace</div><b>6 months</b><p>Late renewal is possible after expiry, with a surcharge of CNY 225/class online or 250/class on paper.</p></div>
+    <div class="clock"><div class="n">After grace</div><b>No revival</b><p>CNIPA cancels the registration. There is no restoration procedure; a new application starts the clock again.</p></div>
+  </div>
+
+  <h2>Official fees, without the agency markup</h2>
+  <div class="card" style="padding:8px 14px">
+    <table>
+      <thead><tr><th>Item (per class)</th><th>Online e-filing</th><th>Paper</th></tr></thead>
+      <tbody>
+        <tr><td>Renewal registration fee</td><td>CNY 450</td><td>CNY 500</td></tr>
+        <tr><td>Late renewal surcharge (grace period)</td><td>+ CNY 225</td><td>+ CNY 250</td></tr>
+        <tr><td>Renewal within the normal 12-month window</td><td>No surcharge</td><td>No surcharge</td></tr>
+      </tbody>
+    </table>
+    <div class="src">CNIPA fee schedule, effective 1 July 2019; online rates apply where the applicant files electronically and accepts electronic service. Agency, translation and notarisation costs are separate. Renewal does not require proof of use.</div>
+  </div>
+
+  <h2>Why a portfolio calendar beats a single reminder</h2>
+  <div class="grid2">
+    <div class="mini"><b>One missed date loses the mark</b><p>A lapsed registration cannot be revived. The brand returns to the register and a third party — or a squatter — can file while you re-apply.</p></div>
+    <div class="mini"><b>Renewal is per class</b><p>A three-class registration costs three renewal fees. The same mark in different classes can have different expiry dates; your docket must track the registration, not just the brand name.</p></div>
+    <div class="mini"><b>Grace is a rescue, not a plan</b><p>The surcharge is modest, but during the gap the mark is not in force. Marketplace takedowns, customs recordals and licence recordals can all be affected.</p></div>
+    <div class="mini"><b>Your team needs one source</b><p>The .ics export creates dated events for the window opening, a 90-day warning, the expiry and the final grace day — importable into Google Calendar, Outlook or Apple Calendar.</p></div>
+  </div>
+
+  <h2>Frequently asked</h2>
+  <div>
+    <details><summary>When exactly does a China trademark expire?</summary><p>The term is 10 years from the date registration is approved. If the registration date is 20 January 2016, the expiry date is 19 January 2026 — the day before the tenth anniversary, not the anniversary itself.</p></details>
+    <details><summary>How early can I file the renewal?</summary><p>Within the 12 months before expiry. Filing earlier is not accepted. If you file on the first day of the window you get the maximum buffer; if you file after expiry you are in the grace period and pay the late surcharge.</p></details>
+    <details><summary>What happens after the 6-month grace period?</summary><p>CNIPA cancels the registration. There is no restoration or retroactive renewal. You must file a new application, and a one-year bar can prevent registration of an identical or similar mark after the cancellation.</p></details>
+    <details><summary>Do I need to prove use to renew?</summary><p>No. Renewal is not conditional on use. But any third party can apply to cancel a registered mark that has not been genuinely used in China for three consecutive years (撤三), so keep dated use evidence separately.</p></details>
+    <details><summary>Does this tool work for a Madrid designation of China?</summary><p>No — a Madrid international registration is renewed through WIPO, not CNIPA, and its renewal date follows the international registration. Use our Madrid China fee calculator for that route. This docket is for direct CNIPA national registrations.</p></details>
+  </div>
+
+  <div class="card">
+    <b style="font-size:14px">Want a second pair of eyes on the portfolio?</b>
+    <p style="font-size:13px;color:var(--mut);margin-top:6px">Send the registration numbers and expiry dates. We will check the CNIPA record, flag marks in or near grace, and quote renewal plus any change or licence recordal in one go.</p>
+    <a class="cta" href="https://calendly.com/huaqingip/30min" target="_blank" rel="noopener">Book a 30-min portfolio review</a>
+    <a class="ghost" href="trademark-renewal-calculator.html">Check one mark's grace period →</a>
+  </div>
+
+  <div class="src">Sources: <b>Trademark Law of the PRC</b> Art. 39–40 (10-year term; renewal within 12 months before expiry; 6-month grace; cancellation if not renewed); CNIPA <b>Trademark Fee Schedule</b> (renewal CNY 450 online / 500 paper per class; late fee CNY 225 / 250 per class); CNIPA Q&amp;A on renewal dates. This page is general information and a docket aid, not legal advice or a substitute for the official register.</div>
+
+  <footer>
+    <div>© 2026 Huaqing Innovation (Huaqing IP / 华青创新) · CNIPA-recorded trademark agency</div>
+    <div style="margin-top:6px"><a href="https://huaqingip.com">huaqingip.com</a> · <a href="mailto:ip@huaqingip.com">ip@huaqingip.com</a> · <a href="https://calendly.com/huaqingip/30min" target="_blank" rel="noopener">Book a call</a></div>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var marks=[];
+  var nextId=1;
+  var dateMode='reg';
+  var feeMode='online';
+  var $=function(id){return document.getElementById(id)};
+  var markEl=$('mark'),regEl=$('regno'),dateEl=$('date'),classesEl=$('classes'),errEl=$('error');
+  var listEl=$('list'),statsEl=$('stats'),asofEl=$('asof');
+  var icsBtn=$('ics'),csvBtn=$('csv'),clearBtn=$('clear');
+
+  function todayCN(){
+    var now=new Date();
+    var cn=new Date(now.getTime()+8*3600000);
+    return new Date(Date.UTC(cn.getUTCFullYear(),cn.getUTCMonth(),cn.getUTCDate()));
+  }
+  var TODAY=todayCN();
+
+  function makeDate(y,m,d){
+    var yy=y+Math.floor(m/12), mm=((m%12)+12)%12;
+    var dt=new Date(Date.UTC(yy,mm,d));
+    if(dt.getUTCMonth()!==mm) dt=new Date(Date.UTC(yy,mm+1,0));
+    return dt;
+  }
+  function parseDate(v){
+    if(!v) return null;
+    var p=v.split('-'); if(p.length!==3) return null;
+    var y=+p[0],m=+p[1]-1,d=+p[2];
+    var dt=makeDate(y,m,d);
+    return (dt.getUTCFullYear()===y&&dt.getUTCMonth()===m&&dt.getUTCDate()===d)?dt:null;
+  }
+  function addDays(dt,n){var d=new Date(dt.getTime());d.setUTCDate(d.getUTCDate()+n);return d;}
+  function addYears(dt,n){return makeDate(dt.getUTCFullYear()+n,dt.getUTCMonth(),dt.getUTCDate())}
+  function addMonths(dt,n){
+    var y=dt.getUTCFullYear(),m=dt.getUTCMonth()+n,day=dt.getUTCDate();
+    return makeDate(y,m,day);
+  }
+  function dayDiff(a,b){return Math.round((a-b)/86400000)}
+  function fmt(dt){
+    var mo=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    return dt.getUTCDate()+' '+mo[dt.getUTCMonth()]+' '+dt.getUTCFullYear();
+  }
+  function iso(dt){
+    var m=('0'+(dt.getUTCMonth()+1)).slice(-2),d=('0'+dt.getUTCDate()).slice(-2);
+    return dt.getUTCFullYear()+'-'+m+'-'+d;
+  }
+  function esc(s){
+    return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]});
+  }
+  function money(n){return 'CNY '+n.toLocaleString('en-US')}
+
+  function compute(m){
+    var expiry = m.mode==='exp' ? m.date : addDays(addYears(m.date,10),-1);
+    var windowOpen = addYears(expiry,-1);
+    var graceEnd = addMonths(expiry,6);
+    var status,days;
+    if(TODAY>graceEnd){status='lapsed';days=dayDiff(TODAY,graceEnd)}
+    else if(TODAY>expiry){status='grace';days=dayDiff(graceEnd,TODAY)}
+    else if(TODAY>=windowOpen){status='open';days=dayDiff(expiry,TODAY)}
+    else {status='upcoming';days=dayDiff(windowOpen,TODAY)}
+    var base=m.classes*(m.fee==='paper'?500:450);
+    var late=m.classes*(m.fee==='paper'?250:225);
+    var fee=status==='lapsed'?0:(status==='grace'?base+late:base);
+    return {expiry:expiry,windowOpen:windowOpen,graceEnd:graceEnd,status:status,days:days,base:base,late:late,fee:fee};
+  }
+
+  function statusPill(c){
+    if(c.status==='lapsed') return '<span class="pill lapsed">Lapsed</span>';
+    if(c.status==='grace') return '<span class="pill grace">Grace · '+c.days+' days left</span>';
+    if(c.status==='upcoming') return '<span class="pill upcoming">Opens in '+c.days+' days</span>';
+    if(c.days<=30) return '<span class="pill urgent">'+c.days+' days left</span>';
+    return '<span class="pill open">Renew now · '+c.days+' days left</span>';
+  }
+  function note(m,c){
+    if(c.status==='lapsed') return '<b>Lapsed.</b> The grace period ended on '+fmt(c.graceEnd)+'. Renewal is no longer possible; a new application is required, and a one-year bar can apply to identical or similar marks.';
+    if(c.status==='grace') return '<b>Grace period — '+c.days+' days left.</b> The normal deadline passed on '+fmt(c.expiry)+'. File by '+fmt(c.graceEnd)+' with the '+money(c.late)+' late fee. After that CNIPA cancels the registration; there is no restoration route.';
+    if(c.status==='upcoming') return '<b>Window opens in '+c.days+' days.</b> You cannot renew earlier than '+fmt(c.windowOpen)+'. The .ics export below creates the reminders.';
+    return '<b>'+c.days+' days left.</b> File before '+fmt(c.expiry)+'. After that the mark enters a 6-month grace period and a late fee of '+money(c.late)+' applies.';
+  }
+  function render(){
+    var counts={open:0,grace:0,lapsed:0,upcoming:0},fee=0;
+    marks.forEach(function(m){var c=compute(m);counts[c.status]++;if(c.status==='open'||c.status==='grace')fee+=c.fee});
+    $('s-marks').textContent=marks.length;
+    $('s-open').textContent=counts.open;
+    $('s-grace').textContent=counts.grace;
+    $('s-lapsed').textContent=counts.lapsed;
+    $('s-fee').textContent=money(fee);
+    asofEl.textContent='China date today: '+fmt(TODAY)+' · deadlines are calculated in China calendar time';
+    icsBtn.disabled=csvBtn.disabled=clearBtn.disabled=marks.length===0;
+    if(!marks.length){
+      listEl.innerHTML='<div class="empty"><b>No marks yet.</b>Add a registration above, or load the example to see how the docket works.</div>';
+      return;
+    }
+    var order={grace:0,open:1,upcoming:2,lapsed:3};
+    var sorted=marks.slice().sort(function(a,b){
+      var ca=compute(a),cb=compute(b);
+      if(order[ca.status]!==order[cb.status]) return order[ca.status]-order[cb.status];
+      return ca.expiry-cb.expiry;
+    });
+    listEl.innerHTML=sorted.map(function(m){
+      var c=compute(m);
+      var cls='mark'+(c.status==='open'&&c.days<=30?' urgent':(c.status==='grace'?' grace':''));
+      var basis=m.mode==='exp'?'Expiry date entered':'Reg. '+fmt(m.date);
+      var feeText=c.status==='lapsed'?'—':money(c.fee)+(c.status==='grace'?'<small>incl. '+money(c.late)+' late fee</small>':(c.status==='upcoming'?'<small>when due</small>':''));
+      return '<div class="'+cls+'">'+
+        '<div class="mhead"><div class="mname"><b>'+esc(m.name)+'</b><span>'+(m.regno?'Reg. No. '+esc(m.regno)+' · ':'')+m.classes+' class'+(m.classes>1?'es':'')+' · '+basis+'</span></div>'+statusPill(c)+'</div>'+
+        '<div class="mgrid">'+
+          '<div class="mcell"><span>Expiry</span><b>'+fmt(c.expiry)+'</b></div>'+
+          '<div class="mcell"><span>Window opened</span><b>'+fmt(c.windowOpen)+'</b></div>'+
+          '<div class="mcell"><span>Grace ends</span><b>'+fmt(c.graceEnd)+'</b></div>'+
+          '<div class="mcell"><span>Official fee ('+(m.fee==='paper'?'paper':'online')+')</span><b>'+feeText+'</b></div>'+
+        '</div>'+
+        '<div class="mnote">'+note(m,c)+'</div>'+
+        '<div class="mfoot"><button class="remove" data-id="'+m.id+'">Remove</button></div>'+
+      '</div>';
+    }).join('');
+    Array.prototype.forEach.call(listEl.querySelectorAll('.remove'),function(b){
+      b.addEventListener('click',function(){
+        var id=+b.getAttribute('data-id');
+        marks=marks.filter(function(x){return x.id!==id});
+        render();
+      });
+    });
+  }
+
+  function setMode(mode){
+    if(dateMode!==mode){dateMode=mode;dateEl.value=''}
+    $('m-reg').classList.toggle('on',mode==='reg');
+    $('m-exp').classList.toggle('on',mode==='exp');
+    $('dateLabel').textContent=mode==='reg'?'Registration date':'Expiry date';
+  }
+  function setFee(mode){
+    feeMode=mode;
+    $('fee-online').classList.toggle('on',mode==='online');
+    $('fee-paper').classList.toggle('on',mode==='paper');
+  }
+  $('m-reg').addEventListener('click',function(){setMode('reg')});
+  $('m-exp').addEventListener('click',function(){setMode('exp')});
+  $('fee-online').addEventListener('click',function(){setFee('online')});
+  $('fee-paper').addEventListener('click',function(){setFee('paper')});
+
+  function showError(msg){
+    errEl.textContent=msg;errEl.className='err show';
+  }
+  function addMark(){
+    var name=markEl.value.trim();
+    var d=parseDate(dateEl.value);
+    var classes=Number(classesEl.value);
+    if(!name){showError('Enter a mark name.');markEl.focus();return}
+    if(!d){showError('Pick a valid '+(dateMode==='reg'?'registration':'expiry')+' date.');dateEl.focus();return}
+    if(!Number.isInteger(classes)||classes<1||classes>45){showError('Classes must be a whole number from 1 to 45.');classesEl.focus();return}
+    errEl.className='err';
+    marks.push({id:nextId++,name:name,regno:regEl.value.trim(),mode:dateMode,date:d,classes:classes,fee:feeMode});
+    markEl.value='';regEl.value='';dateEl.value='';
+    render();
+  }
+  $('add').addEventListener('click',addMark);
+  [markEl,regEl].forEach(function(el){el.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();addMark()}})});
+
+  $('loadExample').addEventListener('click',function(){
+    var expA=addDays(TODAY,21), expB=addDays(TODAY,-75), expC=addDays(TODAY,700);
+    function regFromExpiry(exp){return addYears(addDays(exp,1),-10)}
+    marks=[
+      {id:nextId++,name:'AURORA',regno:'12345678',mode:'reg',date:regFromExpiry(expA),classes:2,fee:'online'},
+      {id:nextId++,name:'NORDIC',regno:'87654321',mode:'reg',date:regFromExpiry(expB),classes:3,fee:'online'},
+      {id:nextId++,name:'VELA',regno:'',mode:'reg',date:regFromExpiry(expC),classes:1,fee:'online'}
+    ];
+    errEl.className='err';render();
+  });
+
+  $('clear').addEventListener('click',function(){
+    if(!marks.length) return;
+    if(confirm('Clear all '+marks.length+' marks from this docket?')){marks=[];render()}
+  });
+
+  function download(name,text,type){
+    var blob=new Blob([text],{type:type});
+    var url=URL.createObjectURL(blob);
+    var a=document.createElement('a');
+    a.href=url;a.download=name;document.body.appendChild(a);a.click();
+    setTimeout(function(){URL.revokeObjectURL(url);a.remove()},800);
+  }
+  function icsText(s){return String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n')}
+  function fold(line){
+    var out='',cur='',bytes=0;
+    Array.from(line).forEach(function(ch){
+      var c=ch.codePointAt(0);
+      var b=c<128?1:(c<2048?2:(c<65536?3:4));
+      if(bytes+b>73){out+=cur+'\r\n ';cur='';bytes=0}
+      cur+=ch;bytes+=b;
+    });
+    return out+cur;
+  }
+  function icsDate(dt){return iso(dt).replace(/-/g,'')}
+  function stamp(){
+    return new Date().toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';
+  }
+  function eventLines(uid,date,summary,desc,alarm){
+    var end=addDays(date,1);
+    var lines=['BEGIN:VEVENT','UID:'+uid+'@huaqingip.com','DTSTAMP:'+stamp(),'DTSTART;VALUE=DATE:'+icsDate(date),'DTEND;VALUE=DATE:'+icsDate(end),'SUMMARY:'+icsText(summary),'DESCRIPTION:'+icsText(desc),'TRANSP:TRANSPARENT'];
+    if(alarm){
+      lines.push('BEGIN:VALARM','TRIGGER:-P7D','ACTION:DISPLAY','DESCRIPTION:'+icsText(summary),'END:VALARM');
+    }
+    lines.push('END:VEVENT');
+    return lines.map(fold);
+  }
+  $('ics').addEventListener('click',function(){
+    if(!marks.length) return;
+    var lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Huaqing IP//China Trademark Renewal Docket//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:China Trademark Renewal Docket'];
+    var t0=TODAY;
+    marks.forEach(function(m){
+      var c=compute(m);if(c.status==='lapsed') return;
+      var fee=money(c.fee);
+      var desc='Mark: '+m.name+'\nRegistration No.: '+(m.regno||'—')+'\nClasses: '+m.classes+'\nOfficial fee: '+fee+' ('+m.fee+')\nFile online: https://sbj.cnipa.gov.cn/sbj/wssq/\nGenerated by Huaqing IP China Trademark Renewal Portfolio Planner. Not legal advice.';
+      if(dayDiff(c.windowOpen,t0)>=0){
+        lines=lines.concat(eventLines('win-'+m.id+'-'+icsDate(c.windowOpen),c.windowOpen,'China TM renewal window opens — '+m.name,desc,false));
+      }
+      var remind=addDays(c.expiry,-90);
+      if(dayDiff(remind,c.windowOpen)<0) remind=c.windowOpen;
+      if(dayDiff(remind,t0)>=0 && dayDiff(c.expiry,t0)>=0){
+        lines=lines.concat(eventLines('rem-'+m.id+'-'+icsDate(remind),remind,'China TM renewal: 90 days to expiry — '+m.name,desc,false));
+      }
+      if(dayDiff(c.expiry,t0)>=0){
+        lines=lines.concat(eventLines('exp-'+m.id+'-'+icsDate(c.expiry),c.expiry,'China TM renewal deadline — '+m.name,desc,true));
+      }
+      if(dayDiff(c.graceEnd,t0)>=0){
+        lines=lines.concat(eventLines('grace-'+m.id+'-'+icsDate(c.graceEnd),c.graceEnd,'China TM final grace day — '+m.name,desc,true));
+      }
+    });
+    lines.push('END:VCALENDAR');
+    download('china-trademark-renewal-docket.ics',lines.join('\r\n')+'\r\n','text/calendar;charset=utf-8');
+  });
+
+  function csvCell(v){
+    v=String(v);
+    if(/^[=+\-@]/.test(v)) v="'"+v;
+    return '"'+v.replace(/"/g,'""')+'"';
+  }
+  $('csv').addEventListener('click',function(){
+    if(!marks.length) return;
+    var rows=[['Mark','Registration No.','Date basis','Expiry','Window opens','Grace ends','Classes','Fee basis','Official fee (CNY)','Status']];
+    marks.forEach(function(m){
+      var c=compute(m);
+      rows.push([m.name,m.regno||'',m.mode==='reg'?'Registration date '+iso(m.date):'Expiry date entered',iso(c.expiry),iso(c.windowOpen),iso(c.graceEnd),m.classes,m.fee,c.fee,c.status]);
+    });
+    var csv=rows.map(function(r){return r.map(csvCell).join(',')}).join('\r\n');
+    download('china-trademark-renewal-portfolio.csv','\ufeff'+csv,'text/csv;charset=utf-8');
+  });
+
+  setMode('reg');setFee('online');render();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"SoftwareApplication","name":"China Trademark Renewal Portfolio Planner","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://huaqingip.com/china-ip-tools/renewal-portfolio-planner.html","description":"Build a multi-mark China trademark renewal docket: calculate 10-year expiry, 12-month renewal window, 6-month grace deadline and official CNIPA fees, then export an .ics calendar and CSV.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Huaqing Innovation (Huaqing IP)","url":"https://huaqingip.com"}},
+    {"@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"When does a China trademark expire?","acceptedAnswer":{"@type":"Answer","text":"The term is 10 years from the registration approval date. The expiry date is the day before the tenth anniversary. For example, a mark approved on 20 January 2016 expires on 19 January 2026."}},
+      {"@type":"Question","name":"How early can I renew a China trademark?","acceptedAnswer":{"@type":"Answer","text":"A renewal may be filed within the 12 months before the expiry date, not earlier. Filing after expiry is possible only in the six-month grace period and requires a late surcharge."}},
+      {"@type":"Question","name":"What happens if I miss the six-month grace period?","acceptedAnswer":{"@type":"Answer","text":"CNIPA cancels the registration. There is no restoration procedure. The owner must file a new application, and a one-year bar can prevent registration of an identical or similar mark after the cancellation."}},
+      {"@type":"Question","name":"What are the official CNIPA renewal fees?","acceptedAnswer":{"@type":"Answer","text":"The renewal fee is CNY 450 per class for an online e-filing or CNY 500 per class on paper. Renewal in the grace period adds a late fee of CNY 225 per class online or CNY 250 per class on paper."}},
+      {"@type":"Question","name":"Can I use this calendar for a Madrid designation of China?","acceptedAnswer":{"@type":"Answer","text":"No. A Madrid international registration is renewed through WIPO, not CNIPA, and its renewal date follows the international registration. This tool covers direct CNIPA national registrations."}}
+    ]}
+  ]
+}
+</script>
+</body>
+</html>
